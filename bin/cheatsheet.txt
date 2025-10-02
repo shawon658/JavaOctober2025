@@ -1,0 +1,143 @@
+1. Variables
+
+Definition: Container to store data.
+
+Types:
+
+Local Variable → Declared inside method/block, exists only during method execution.
+
+Instance Variable → Declared in class, belongs to object, default initialized.
+
+Static (Class) Variable → Declared with static, belongs to class, shared among all objects.
+
+Final Variable → Declared final, value cannot change.
+
+Rules:
+
+Local vars must be initialized before use.
+
+Static/instance vars have default values.
+
+Variable shadowing occurs when local var hides instance var.
+
+Cannot declare static local variables.
+
+this cannot be used in static context.
+
+Primitive vs Non-Primitive
+
+Primitive: byte, short, int, long, float, double, char, boolean.
+
+Non-Primitive: String, arrays, objects, classes.
+
+Primitive stores value; Non-primitive stores reference.
+
+Default Values (instance/static variables)
+
+Type	Default
+byte	0
+short	0
+int	0
+long	0L
+float	0.0f
+double	0.0
+char	'\u0000'
+boolean	false
+Object	null
+2. Data Types
+
+Definition: Specifies type of data a variable can hold.
+
+Primitive: byte, short, int, long, float, double, char, boolean.
+Non-Primitive (Reference): String, Array, Class, Object, Enum.
+
+Type Casting:
+
+Widening (Implicit): small → large (int → double).
+
+Narrowing (Explicit): large → small (double → int).
+
+Constants: final variables cannot change value.
+Wrapper Classes: Object forms of primitives (Integer, Double, Boolean).
+
+3. Methods
+
+Definition: Block of code that performs a task.
+
+Types:
+
+Instance Method: Belongs to object; can access instance & static vars.
+
+Static Method: Belongs to class; cannot access instance vars directly.
+
+Void Method: Does not return value.
+
+Non-Void Method: Returns value of declared type.
+
+Final Method: Cannot be overridden.
+
+Abstract Method: Declared in abstract class; must be overridden.
+
+Overloading vs Overriding
+
+Overloading: Same name, different parameters, same class.
+
+Overriding: Subclass redefines parent class method.
+
+Other Rules:
+
+Method can be recursive.
+
+Method cannot be declared inside another method.
+
+Pass-by-value: primitives copy value, objects copy reference.
+
+Static method cannot use this.
+
+4. Conditional Statements
+
+Definition: Executes code based on conditions.
+
+Types:
+
+if → executes if condition is true.
+
+if-else → executes one block if true, another if false.
+
+if-else if-else → multiple exclusive conditions.
+
+Nested if → if inside another if.
+
+Switch → multi-way branch; works with int, byte, short, char, String, enum.
+
+Ternary Operator (? :) → shorthand for if-else.
+
+Logical Operators:
+
+AND → && (short-circuit)
+
+OR → || (short-circuit)
+
+NOT → !
+
+Can combine multiple conditions: (a > b && c < d) || e == f
+
+Switch Notes:
+
+Case values must be unique.
+
+break prevents fall-through.
+
+Default can appear anywhere.
+
+✅ Tips
+
+Local vars must be initialized before use.
+
+Static → shared, belongs to class.
+
+Final → constant, cannot change.
+
+Logical operators can combine conditions in if.
+
+Methods → organize code, return values when needed.

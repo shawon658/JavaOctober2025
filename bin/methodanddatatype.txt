@@ -1,0 +1,141 @@
+1. What is a method in Java?
+A block of code that performs a specific task and can be called by name.
+
+2. Types of methods?
+
+Instance method → belongs to object.
+
+Static method → belongs to class.
+
+3. Difference between static and instance method?
+
+Static → called using class name, cannot access instance variables directly.
+
+Instance → called using object, can access instance & static variables.
+
+4. Can a method return void?
+Yes, void means the method does not return any value.
+
+5. Difference between void and non-void method?
+
+Void → no return value.
+
+Non-void → returns a value of declared type.
+
+6. What is method overloading?
+Multiple methods in the same class with same name but different parameters.
+
+7. What is method overriding?
+Subclass provides its own implementation of a method already defined in parent class.
+
+8. Can we overload main() method?
+Yes, you can have multiple main methods with different parameters, but JVM calls only public static void main(String[] args).
+
+9. Can static methods be overridden?
+No, static methods are hidden, not overridden.
+
+10. Can a method call itself?
+Yes, this is called recursion.
+
+11. Difference between pass by value and pass by reference in methods?
+
+Java is always pass-by-value.
+
+For objects, value is the reference, so object content can change.
+
+12. Can a method return multiple values?
+No, a method can return only one value, but can return objects or arrays to hold multiple values.
+
+13. Can we declare a method inside another method?
+No, Java does not allow nested method declarations.
+
+14. What is a final method?
+A method declared final cannot be overridden by subclasses.
+
+15. Can a method be abstract and static at the same time?
+No, abstract methods cannot be static.
+
+16. Can a method throw multiple exceptions?
+Yes, using throws Exception1, Exception2.
+
+17. Difference between default, private, protected, public methods?
+
+Private → accessible only within class.
+
+Default → package-private.
+
+Protected → package + subclasses.
+
+Public → accessible everywhere.
+
+Java Data Types – Mock Interview Questions
+
+1. What is a data type in Java?
+Specifies the type of data a variable can hold.
+
+2. Types of data types?
+
+Primitive → byte, short, int, long, float, double, char, boolean.
+
+Non-primitive (reference) → String, arrays, objects, classes.
+
+3. Difference between primitive and non-primitive data types?
+
+Primitive → stores actual value, predefined.
+
+Non-primitive → stores reference/address of object, can be null.
+
+4. Size and default value of int?
+Size → 4 bytes, default → 0
+
+5. Size and default value of boolean?
+Size → 1 bit (not precisely defined), default → false
+
+6. Can we create custom data types in Java?
+Yes, using classes, interfaces, and enums.
+
+7. Difference between float and double?
+
+Float → 32-bit, less precise.
+
+Double → 64-bit, more precise.
+
+8. Can we assign one data type to another?
+Yes, using type casting (widening or narrowing).
+
+9. Difference between widening and narrowing?
+
+Widening → small → large type (automatic).
+
+Narrowing → large → small type (manual, may lose data).
+
+10. Can a variable hold null?
+
+Primitive → no.
+
+Reference → yes.
+
+11. What is constant variable in Java?
+A variable declared final whose value cannot change.
+
+12. Can we change value of a final variable?
+No, once initialized, it cannot be changed.
+
+13. Difference between wrapper class and primitive type?
+
+Wrapper class → object (Integer, Double, etc.)
+
+Primitive → actual value, not object.
+
+14. What are default values of primitive types?
+
+byte, short, int, long → 0
+
+float, double → 0.0
+
+char → '\u0000'
+
+boolean → false
+
+15. Are Strings primitive?
+No, String is a non-primitive reference type.

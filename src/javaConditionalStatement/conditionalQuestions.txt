@@ -1,0 +1,98 @@
+1. What is a conditional statement?
+Executes code based on a condition (if, if-else, switch).
+
+2. Difference between if and if-else?
+if → executes when true; if-else → executes one block if true, another if false.
+
+3. Difference between if-else if-else and nested if?
+if-else if-else → sequential checks; nested if → if inside if.
+
+4. What is a switch statement?
+Multi-way branch to execute code based on a variable’s value.
+
+5. Difference between switch and if-else?
+switch → discrete values; if-else → complex conditions/ranges.
+
+6. Can switch work with Strings?
+Yes, from Java 7 onwards.
+
+7. Can we use switch with boolean, long, float, double?
+No, only int, byte, short, char, String, and enum.
+
+8. What is the ternary operator?
+Shorthand if-else: condition ? valueIfTrue : valueIfFalse.
+
+9. Can we nest if statements?
+Yes, an if can be inside another if.
+
+10. Can we nest switch statements?
+Yes, a switch can be inside another switch or if.
+
+11. What is short-circuit evaluation?
+&& and || stop evaluating once the result is determined.
+
+12. Difference between && and &?
+&& → short-circuit AND; & → evaluates both conditions.
+
+13. Difference between || and |?
+|| → short-circuit OR; | → evaluates both conditions.
+
+14. What happens if no break is used in switch?
+Execution “falls through” to the next case.
+
+15. Can switch have multiple cases with same value?
+No, case values must be unique.
+
+16. Can default case come at the top of switch?
+Yes, it can appear anywhere.
+
+17. Can an if condition check multiple variables?
+Yes, using logical operators (&&, ||, !).
+
+18. Difference between if and ternary operator?
+if → executes statements; ternary → returns a single value.
+
+19. Can we have empty if block?
+Yes, but it serves no purpose.
+
+20. Difference between equality == and equals() in if?
+== → compares primitives or references; equals() → compares object content.
+
+21. What is nested ternary operator?
+Ternary inside another ternary: a > b ? "X" : (a == b ? "Y" : "Z").
+
+22. Can we use switch with enum?
+Yes, enums are supported in switch.
+
+23. Can we use break in if?
+No, break is only for loops and switch.
+
+24. Can we use continue in if?
+No, continue is only for loops.
+
+25. What is the use of default in switch?
+Executes if no case matches.
+
+26. Can if condition be negative or false?
+Yes, any boolean expression (true/false) is valid.
+
+27. Difference between if and while?
+if → executes once if true; while → executes repeatedly while condition is true.
+
+28. Can switch variable be expression?
+Yes, simple expressions returning supported type are allowed.
+
+29. Can we use logical NOT ! on non-boolean in if?
+No, ! only works on boolean expressions.
+
+30. What is conditional operator associativity?
+Ternary operator (? :) is right-to-left associative.
+
+31. Can we use floating-point in switch?
+No, only int, byte, short, char, String, enum.
+
+32. How to combine multiple conditions in if?
+Using && (AND), || (OR), and ! (NOT).
+
+33. Difference between nested if and if-else if ladder?
+Nested if → checks condition inside another condition; if-else if → sequential exclusive checks.
