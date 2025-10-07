@@ -1,0 +1,155 @@
+1. What is a variable in Java?
+
+A container that stores data values of a specific type.
+
+2. What are the types of variables in Java?
+
+Local variable → declared inside a method/block, accessible only there.
+
+Instance variable → declared in a class but outside methods, belongs to objects.
+
+Static (class) variable → declared with static, shared by all objects.
+
+Final variable → declared with final, value cannot change.
+
+3. Difference between local and instance variables?
+
+Local → exists only during method execution.
+
+Instance → exists as long as the object exists.
+
+4. Difference between instance and static variable?
+
+Instance → belongs to object.
+
+Static → belongs to class, shared among all objects.
+
+5. Can a local variable be static?
+
+No, local variables cannot have static modifier.
+
+6. What is a final variable?
+
+A variable whose value cannot be changed once initialized.
+
+7. Difference between final, static, and instance variable?
+
+Final → constant value.
+
+Static → class-level shared variable.
+
+Instance → object-level variable.
+
+8. What is variable shadowing?
+
+When a local variable has the same name as an instance variable, the local one hides the instance variable.
+
+9. Can we declare a variable without initializing it?
+
+Local → must be initialized before use.
+
+Instance/Static → default values are assigned automatically.
+
+10. Default values for instance/static variables?
+
+byte, short, int, long → 0
+
+float, double → 0.0
+
+char → '\u0000'
+
+boolean → false
+
+Object/Reference → null
+
+11. Can we have multiple variables of same name in different methods?
+
+Yes, each method has its own local scope.
+
+12. What are primitive and non-primitive variables?
+
+Primitive → store simple values (int, char, boolean, etc.)
+
+Non-primitive → store reference to objects (String, array, class objects)
+
+13. Can a static variable access instance variable directly?
+
+No, static variables/methods cannot access instance variables directly.
+
+14. Can a local variable access instance/static variables?
+
+Yes, local variables can access instance and static variables.
+
+15. Difference between const and final in Java?
+
+Java does not have const; final is used to make constants.
+
+16. Can we change value of a static final variable?
+
+No, static final behaves like a constant; value cannot change.
+
+17. Scope of variables in Java?
+
+Local → method/block
+
+Instance → object
+
+Static → class
+
+18. Can we have a variable named same as a class?
+
+Yes, but it’s not recommended.
+
+19. Can arrays be declared as variables?
+
+Yes, arrays are reference type variables.
+
+20. Difference between primitive and reference variables?
+
+Primitive → stores actual value.
+
+Reference → stores memory address of object.
+
+21. What is a constant variable?
+
+A variable declared with final whose value cannot change.
+
+22. Can we pass a variable by reference in Java?
+
+Java is always pass-by-value; objects are passed by reference value.
+
+23. Can a static method access a local variable?
+
+Yes, if the local variable exists in the method itself.
+
+24. Can we use variable before declaration?
+
+No, variable must be declared before use.
+
+25. Can we have instance variables inside static block?
+
+No, static block can only access static variables.
+
+26. Difference between mutable and immutable variables?
+
+Mutable → value can change (e.g., normal variables, StringBuilder)
+
+Immutable → value cannot change (e.g., final variable, String)
+
+27. What is a class variable?
+
+A variable declared with static that is shared among all objects of the class.
+
+28. Can a final variable be initialized later?
+
+Yes, a blank final can be initialized in constructor or static block (for static final).
+
+29. Can we use this keyword with static variable?
+
+No, this refers to an object, static belongs to class.
+
+30. Difference between compile-time and run-time initialization of variables?
+
+Compile-time → final static constants.
+
+Run-time → instance or non-final variables initialized at object creation.

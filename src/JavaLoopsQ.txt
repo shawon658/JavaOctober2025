@@ -1,0 +1,122 @@
+1. What are loops in Java?
+A control structure that repeats a block of code until a condition is false.
+
+2. Types of loops in Java?
+
+for
+
+while
+
+do-while
+
+Enhanced for-each
+
+3. Difference between while and do-while loop?
+
+while → checks condition before execution.
+
+do-while → executes at least once, condition checked after.
+
+4. When to use for loop vs while loop?
+
+for loop → when number of iterations is known.
+
+while loop → when iterations depend on a condition.
+
+For Loop
+
+5. Syntax of a for loop?
+for(initialization; condition; update) { ... }
+
+6. Can initialization and update be skipped in for loop?
+Yes, they are optional. Example:
+
+for( ; condition; ) { ... }
+
+
+7. Can for loop run infinitely?
+Yes, if condition is always true, e.g., for(;;).
+
+While & Do-While
+
+8. When would you use do-while loop?
+When the loop body must execute at least once.
+
+9. Can a while loop run infinitely?
+Yes, if condition never becomes false.
+
+Enhanced For Loop (For-Each)
+
+10. What is enhanced for loop?
+A simplified loop for arrays/collections.
+
+11. Limitation of for-each loop?
+
+Cannot directly modify array/collection elements.
+
+Cannot track index.
+
+Nested Loops
+
+12. What is a nested loop?
+A loop inside another loop.
+
+13. Example use case of nested loops?
+Printing patterns, multiplication tables.
+
+14. Complexity of nested loops?
+If both run n times → O(n²).
+
+Break & Continue
+
+15. What is break in loops?
+Exits the loop immediately.
+
+16. What is continue in loops?
+Skips current iteration and moves to next.
+
+17. Difference between break and continue?
+
+break → terminates loop.
+
+continue → skips one iteration, loop continues.
+
+18. What are loop labels?
+Names for loops used with break and continue to control nested loops.
+
+Special Cases
+
+19. Can we declare multiple variables in a for loop?
+Yes: for(int i=0, j=10; i<j; i++, j--).
+
+20. Can we update multiple variables in a for loop?
+Yes, using comma operator.
+
+21. What is an infinite loop? Give example.
+Loop that never ends. Example:
+
+while(true) { }
+
+
+22. Can we use return inside a loop?
+Yes, it will exit both the loop and the method.
+
+Advanced
+
+23. What is the difference between for and enhanced for loop?
+
+For → gives index, flexible.
+
+Enhanced for → simpler, only values, no index.
+
+24. Can loops be used with switch-case?
+Yes, you can run a switch inside a loop or vice versa.
+
+25. Can we write a loop without body?
+Yes:
+
+for(int i=0; i<5; System.out.println(i++));
+
+
+26. Are loops faster than recursion?
+Generally yes, loops are more memory-efficient than recursion.
